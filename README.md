@@ -5,8 +5,8 @@
 I’m a first year B.Tech CSE (AI) student at upGrad School of Technology, Pune. I like building tools that make everyday tasks easier, from turning a hand gesture into a phrase to helping everyone.
 ## Projects
 
-- [Handline](https://github.com/TatvagnaTandel/handline) turns custom hand gestures into phrases you can display or speak.
-- [PRAKRITI](https://github.com/TatvagnaTandel/Prakriti-AyushOS) is a Smart India Hackathon team prototype for evidence-backed skill profiles and explainable candidate matching in AYUSH.
-- [uGSOT Open Source Events](https://github.com/TatvagnaTandel/UpGradSOT-Open-Source-Web) is a student portal demo for discovering open-source programs and tracking deadlines.
+Many Made , Many More to Come.
+
+Notable Ones - None that are very exceptional , if you find any in the pushed repo's , please inform me :D
 
 
